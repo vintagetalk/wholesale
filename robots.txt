@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://wholesale.vintagetalk.co.kr/sitemap.xml
+
+#DaumWebMasterTool:5c1bb06e08c0e3956890ca437edfeb94ffeb28c0a62d5c5cb601171cb3ffd886:iwMqM3vBlimAAHTqYfhJpg==
