@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wholesale.vintagetalk.co.kr/sitemap.xml
