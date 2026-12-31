@@ -646,7 +646,7 @@ footer p{margin:0 0 6px}
   <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next photo">›</button>
 </dialog>
 
-<script src="https://vintagetalk.github.io/japan/prices.js"></script>
+<script src="https://vintagetalk.github.io/japan/prices.js?v=175"></script>
 <script>
 // ===== 사이트 정보: 여기만 고치면 됩니다 =====
 const SITE = {
@@ -835,7 +835,7 @@ function plannedChange(id, entry) {
 function itemHtml(i) {
   const entry = P[i.id];
   const p = entry && Number.isFinite(entry.container) && entry.container > 0 ? entry : null;
-  const indicative = p && ["hardoff-hakata","hokkaido-value","mix-okinawa","hardoff-okinawa","gen-hachinohe","gen-tohoku","gen-tohoku-a","bookoff-miyagi"].includes(i.id);
+  const indicative = p && (p.indicative === false ? false : p.indicative === true || ["hardoff-hakata","hokkaido-value","mix-okinawa","hardoff-okinawa","gen-hachinohe","gen-tohoku","gen-tohoku-a","bookoff-miyagi"].includes(i.id));
   const guide = indicative ? '<span class="guide-price">' + esc("Indicative price based on an assumed weight of 24 metric tons. The final price may vary with the actual weight at shipment.") + '</span>' : "";
   const price = p
     ? `<span class="pr num"><small class="lbl">40ft container</small>${man(p.container)}<small class="vat-tag">${T("incl. VAT", "incl. VAT")}</small></span>`
